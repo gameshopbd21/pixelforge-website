@@ -1,4 +1,4 @@
-# PixelForge Studio — Professional Website v2
+# PixelForge Studio by Shohan, Dhaka — Professional Website
 
 A polished, single-file professional website for **PixelForge Studio**: websites, browser games, AI agents & chatbots, social media marketing, Meta/Google/TikTok ads setup/copy/creative, SEO, content, branding, image design, automation, data and research. Remote from Dhaka, Bangladesh, working worldwide.
 
@@ -30,4 +30,17 @@ Upload `index.html`, `robots.txt`, `sitemap.xml` (and this `README.md`) to the r
 - WhatsApp: https://wa.me/8801600640188
 - Fiverr: https://www.fiverr.com/gameshopbd21
 - GitHub: https://github.com/gameshopbd21
-- LinkedIn: https://www.linkedin.com/in/shohanur-rahman-a9072a455
+- LinkedIn: https://www.linkedin.com/in/md-shohan-reza-a9072a455
+
+## Find PixelForge Studio by Shohan
+
+- Official website: https://gameshopbd21.github.io/pixelforge-website/
+- Services: https://gameshopbd21.github.io/pixelforge-website/#services
+- Marketing & ads: https://gameshopbd21.github.io/pixelforge-website/#marketing
+- Live demos: https://gameshopbd21.github.io/pixelforge-website/#demos
+- Contact: https://gameshopbd21.github.io/pixelforge-website/#contact
+- GitHub: https://github.com/gameshopbd21
+- LinkedIn: https://www.linkedin.com/in/md-shohan-reza-a9072a455
+- Fiverr: https://www.fiverr.com/gameshopbd21
+
+Search terms: **PixelForge Studio by Shohan**, **PixelForge Studio Dhaka**, **gameshopbd21 PixelForge**.
