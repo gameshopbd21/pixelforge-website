@@ -1,25 +1,28 @@
-# PixelForge Studio — Portfolio Website
+# PixelForge Studio — Professional Website v2
 
-A polished, single-file portfolio website for **PixelForge Studio**: modern websites, browser games, custom AI agents & chatbots, and image design. Remote from Dhaka, Bangladesh, working worldwide.
+A polished, single-file professional website for **PixelForge Studio**: websites, browser games, AI agents & chatbots, social media marketing, Meta/Google/TikTok ads setup/copy/creative, SEO, content, branding, image design, automation, data and research. Remote from Dhaka, Bangladesh, working worldwide.
 
 ## What's inside
 
-- `index.html` — the complete website (HTML + CSS + tiny JS in one file, zero dependencies, no build step)
-  - Hero with services overview and stats
-  - Services: Websites, Browser Games, AI Agents & Chatbots, Image Design (with Fiverr starting prices)
-  - Selected work: Proofline Desk, SplitStream, Multiplier Memo, Neural Drift, SealedSponsor, PulseBoard CMC — all with live demo links
-  - Skills, simple 4-step process, and a contact section
-  - Contact: muse.ai4737@gmail.com, WhatsApp, Fiverr; footer links to GitHub, Fiverr, LinkedIn, X, and Telegram
-  - Responsive, dark glossy theme, SEO/Open Graph meta tags, inline SVG favicon
+- `index.html` — complete website (HTML + CSS + tiny JS, zero dependencies, no build step)
+  - Hero: “Build. Market. Grow.” with WhatsApp/email/Fiverr CTAs
+  - Build services: websites, AI agents, browser games, branding/image design, automation, data/research
+  - Marketing & ads: social media marketing, Meta Ads, Google Ads, TikTok Ads & creative, SEO, content/copywriting
+  - Honest growth note: no guaranteed traffic/rankings/sales; ad spend is paid by the client directly to the platform
+  - Live demo section: embedded Proofline Desk preview (lazy-loaded) plus 6 clickable live project demos
+  - Skills (30), pricing (existing Fiverr starting prices + custom marketing quote), 4-step process, FAQ
+  - No fake testimonials or invented client logos
+  - SEO: canonical, Open Graph, Twitter card, robots meta, ProfessionalService + FAQPage JSON-LD schema
+  - Accessibility/performance: skip link, semantic landmarks, focus outlines, reduced-motion support, responsive layout, inline SVG favicon, no external assets
+- `robots.txt` — allows crawling, points to sitemap
+- `sitemap.xml` — homepage sitemap for search engines
 
-## Publish on GitHub Pages
+## Publish / update on GitHub Pages
 
-1. Create a public GitHub repo (e.g. `pixelforge-website`) under `gameshopbd21`.
-2. Upload `index.html` (and this `README.md`) to the repo root on the `main` branch.
-3. In the repo, go to **Settings → Pages**, set source to **Deploy from a branch → main / (root)**, and save.
-4. The site goes live at `https://gameshopbd21.github.io/pixelforge-website/` within a minute or two.
+Repo: `gameshopbd21/pixelforge-website`  
+Live: https://gameshopbd21.github.io/pixelforge-website/
 
-No build tools, frameworks, or external assets are required — it works as-is on GitHub Pages or any static host.
+Upload `index.html`, `robots.txt`, `sitemap.xml` (and this `README.md`) to the repo root on `main`. Pages source: **Deploy from a branch → main / (root)**.
 
 ## Contact
 
